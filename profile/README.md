@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../assets/stealify-wordmark.svg" alt="Stealify" width="460" />
+</p>
+
 # Announcement: The Stealify Lang Universal Model
 
 Introducing a content-addressed LLM and target engine that synthesizes cross-platform code, eliminates build cascades, and enables deterministic virtual machines via low-level binary isolation.

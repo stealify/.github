@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" width="1280" height="640" role="img" aria-label="Stealify Banner">
+  <defs>
+    <linearGradient id="bn-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070910" />
+      <stop offset="50%" stop-color="#0E1222" />
+      <stop offset="100%" stop-color="#070910" />
+    </linearGradient>
+
+    <radialGradient id="glow-cyan" cx="25%" cy="35%" r="40%">
+      <stop offset="0%" stop-color="#00F5D4" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#00F5D4" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="glow-magenta" cx="75%" cy="70%" r="45%">
+      <stop offset="0%" stop-color="#FF006E" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#FF006E" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="bn-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5D4" />
+      <stop offset="35%" stop-color="#8338EC" />
+      <stop offset="70%" stop-color="#FF006E" />
+      <stop offset="100%" stop-color="#FFBE0B" />
+    </linearGradient>
+
+    <pattern id="dot-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFFFFF" opacity="0.09" />
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="640" fill="url(#bn-bg)" />
+  <rect width="1280" height="640" fill="url(#dot-grid)" />
+  <rect width="1280" height="640" fill="url(#glow-cyan)" />
+  <rect width="1280" height="640" fill="url(#glow-magenta)" />
+
+  <g fill="none" stroke="url(#bn-grad)" opacity="0.12" stroke-width="2">
+    <ellipse cx="320" cy="320" rx="520" ry="210" transform="rotate(-18 320 320)" />
+    <ellipse cx="320" cy="320" rx="520" ry="210" transform="rotate(24 320 320)" />
+  </g>
+
+  <g transform="translate(120, 128) scale(0.75)">
+    <circle cx="256" cy="256" r="240" fill="#0B0E17" opacity="0.92" />
+    <circle cx="256" cy="256" r="236" fill="none" stroke="url(#bn-grad)" stroke-width="4" opacity="0.85" />
+    <g fill="none" stroke-width="8">
+      <ellipse cx="256" cy="256" rx="176" ry="70" transform="rotate(-30 256 256)" stroke="#00F5D4" opacity="0.9" />
+      <ellipse cx="256" cy="256" rx="176" ry="70" transform="rotate(30 256 256)" stroke="#FF006E" opacity="0.9" />
+      <ellipse cx="256" cy="256" rx="176" ry="70" transform="rotate(90 256 256)" stroke="#8338EC" opacity="0.75" />
+    </g>
+    <path d="M 320 156 C 238 122, 166 172, 194 224 C 216 266, 296 246, 318 288 C 346 340, 274 390, 192 356" fill="none" stroke="url(#bn-grad)" stroke-width="34" stroke-linecap="round" />
+    <path d="M 320 156 C 238 122, 166 172, 194 224 C 216 266, 296 246, 318 288 C 346 340, 274 390, 192 356" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.45" />
+    <circle cx="320" cy="156" r="12" fill="#00F5D4" stroke="#0B0E17" stroke-width="4" />
+    <circle cx="192" cy="356" r="12" fill="#FFBE0B" stroke="#0B0E17" stroke-width="4" />
+    <circle cx="256" cy="256" r="9" fill="#FFFFFF" />
+  </g>
+
+  <text x="560" y="315" fill="#F8FAFC" font-family="&#39;Inter&#39;, &#39;Space Grotesk&#39;, system-ui, -apple-system, sans-serif" font-weight="800" font-size="96" letter-spacing="12">STEALIFY</text>
+
+  <rect x="564" y="346" width="180" height="6" rx="3" fill="url(#bn-grad)" />
+
+  <text x="564" y="396" fill="#94A3B8" font-family="&#39;JetBrains Mono&#39;, ui-monospace, SFMono-Regular, Menlo, monospace" font-weight="500" font-size="22" letter-spacing="4">HOLONOMIC SYSTEMS &amp; ZERO-OVERHEAD TOOLING</text>
+</svg>

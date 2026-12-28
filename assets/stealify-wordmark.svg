@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 160" width="640" height="160" role="img" aria-label="Stealify">
+  <defs>
+    <style>
+      .wordmark-text {
+        fill: #0F172A;
+        font-family: 'Inter', 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
+        font-weight: 800;
+        font-size: 62px;
+        letter-spacing: 8px;
+      }
+      .sub-text {
+        fill: #64748B;
+        font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-weight: 500;
+        font-size: 13px;
+        letter-spacing: 3.5px;
+      }
+      @media (prefers-color-scheme: dark) {
+        .wordmark-text { fill: #F8FAFC; }
+        .sub-text { fill: #94A3B8; }
+      }
+    </style>
+
+    <radialGradient id="wm-bg" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#191F36" />
+      <stop offset="100%" stop-color="#0B0E17" />
+    </radialGradient>
+
+    <linearGradient id="wm-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5D4" />
+      <stop offset="35%" stop-color="#8338EC" />
+      <stop offset="70%" stop-color="#FF006E" />
+      <stop offset="100%" stop-color="#FFBE0B" />
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(16, 16) scale(0.25)">
+    <circle cx="256" cy="256" r="240" fill="url(#wm-bg)" />
+    <circle cx="256" cy="256" r="234" fill="none" stroke="url(#wm-grad)" stroke-width="6" opacity="0.8" />
+    <g fill="none" stroke-width="10">
+      <ellipse cx="256" cy="256" rx="176" ry="70" transform="rotate(-30 256 256)" stroke="#00F5D4" opacity="0.85" />
+      <ellipse cx="256" cy="256" rx="176" ry="70" transform="rotate(30 256 256)" stroke="#FF006E" opacity="0.85" />
+      <ellipse cx="256" cy="256" rx="176" ry="70" transform="rotate(90 256 256)" stroke="#8338EC" opacity="0.7" />
+    </g>
+    <path d="M 320 156 C 238 122, 166 172, 194 224 C 216 266, 296 246, 318 288 C 346 340, 274 390, 192 356" fill="none" stroke="url(#wm-grad)" stroke-width="38" stroke-linecap="round" />
+    <circle cx="320" cy="156" r="14" fill="#00F5D4" stroke="#0B0E17" stroke-width="4" />
+    <circle cx="192" cy="356" r="14" fill="#FFBE0B" stroke="#0B0E17" stroke-width="4" />
+  </g>
+
+  <text x="172" y="96" class="wordmark-text">STEALIFY</text>
+  <rect x="174" y="110" width="96" height="4" rx="2" fill="url(#wm-grad)" />
+  <text x="284" y="117" class="sub-text">HOLONOMIC ARCHITECTURE</text>
+</svg>
