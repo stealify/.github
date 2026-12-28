@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <radialGradient id="lve-aura" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#D9162B" stop-opacity="0.42"/>
+      <stop offset="65%" stop-color="#D9162B" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#0A0A0D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lve-fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#EFECE6"/>
+      <stop offset="100%" stop-color="#B8B6B2"/>
+    </linearGradient>
+    <linearGradient id="lve-wing" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D9162B"/>
+      <stop offset="100%" stop-color="#4A060E"/>
+    </linearGradient>
+    <linearGradient id="lve-horn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A4D55"/>
+      <stop offset="100%" stop-color="#1A1B20"/>
+    </linearGradient>
+    <filter id="lve-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Chamfered Obsidian Hex HUD Frame -->
+  <polygon points="256,16 468,136 468,376 256,496 44,376 44,136" fill="#0A0A0D" stroke="#D9162B" stroke-width="6"/>
+  <polygon points="256,30 454,143 454,369 256,482 58,369 58,143" fill="none" stroke="#FF2A3C" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="256" cy="256" r="196" fill="url(#lve-aura)"/>
+
+  <!-- HUD Corner Accents -->
+  <path d="M210 24 L256 8 L302 24" stroke="#FF2A3C" stroke-width="3" fill="none"/>
+  <path d="M210 488 L256 504 L302 488" stroke="#FF2A3C" stroke-width="3" fill="none"/>
+
+  <!-- Flared Crimson-Veined Bat/Dragon Wings -->
+  <g stroke="#0A0A0D" stroke-width="4" stroke-linejoin="round">
+    <!-- Left Wing -->
+    <path d="M180 284 L58 176 L88 266 L64 338 L130 318 L156 364 L196 312 Z" fill="url(#lve-wing)"/>
+    <path d="M174 282 L76 196 M168 292 L92 268 M166 300 L114 316" stroke="#FF2A3C" stroke-width="2.5" opacity="0.8"/>
+    <!-- Right Wing -->
+    <path d="M332 284 L454 176 L424 266 L448 338 L382 318 L356 364 L316 312 Z" fill="url(#lve-wing)"/>
+    <path d="M338 282 L436 196 M344 292 L420 268 M346 300 L398 316" stroke="#FF2A3C" stroke-width="2.5" opacity="0.8"/>
+  </g>
+
+  <!-- Curved Horns -->
+  <path d="M198 156 C168 118, 166 84, 186 64 C194 94, 212 118, 224 144 Z" fill="url(#lve-horn)" stroke="#0A0A0D" stroke-width="4"/>
+  <path d="M314 156 C344 118, 346 84, 326 64 C318 94, 300 118, 288 144 Z" fill="url(#lve-horn)" stroke="#0A0A0D" stroke-width="4"/>
+
+  <!-- White Dragon Head Silhouette & Fur Spikes -->
+  <path d="M256 108 L280 144 L314 134 L316 172 L358 188 L334 234 L350 278 L314 316 L286 356 L256 372 L226 356 L198 316 L162 278 L178 234 L154 188 L196 172 L198 134 L232 144 Z" fill="url(#lve-fur)" stroke="#0A0A0D" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Angry Furrowed Brow -->
+  <path d="M188 214 L244 244 L256 234 L268 244 L324 214" stroke="#0A0A0D" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+  <!-- Glowing Ember Red Eyes -->
+  <g filter="url(#lve-glow)">
+    <polygon points="196,228 242,250 228,270 198,258" fill="#FF2A3C"/>
+    <polygon points="316,228 270,250 284,270 314,258" fill="#FF2A3C"/>
+  </g>
+  <!-- Slit Pupils -->
+  <polygon points="218,240 223,254 216,262 213,248" fill="#0A0A0D"/>
+  <polygon points="294,240 299,248 296,262 289,254" fill="#0A0A0D"/>
+  <circle cx="212" cy="246" r="3" fill="#FFFFFF"/>
+  <circle cx="288" cy="246" r="3" fill="#FFFFFF"/>
+
+  <!-- Snarling Mouth & Razor Twin Fangs -->
+  <path d="M204 294 Q256 276 308 294 Q296 346 256 350 Q216 346 204 294 Z" fill="#180508" stroke="#0A0A0D" stroke-width="4"/>
+  <!-- Upper Fangs -->
+  <polygon points="216,294 226,336 238,292" fill="#FFFFFF" stroke="#0A0A0D" stroke-width="2.5"/>
+  <polygon points="296,294 286,336 274,292" fill="#FFFFFF" stroke="#0A0A0D" stroke-width="2.5"/>
+  <!-- Center Teeth -->
+  <polygon points="240,291 248,306 256,291 264,306 272,291" fill="#EFECE6"/>
+  <!-- Lower Fangs -->
+  <polygon points="232,340 238,322 246,342" fill="#EFECE6"/>
+  <polygon points="280,340 274,322 266,342" fill="#EFECE6"/>
+  <!-- Crimson Fang Drip -->
+  <path d="M226 336 L226 352" stroke="#FF2A3C" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Bottom Chest Tag -->
+  <polygon points="208,420 304,420 292,444 220,444" fill="#D9162B"/>
+  <text x="256" y="437" text-anchor="middle" font-family="'Oswald', Impact, sans-serif" font-weight="700" font-size="16" letter-spacing="3" fill="#EFECE6">LUMI // 0B</text>
+</svg>

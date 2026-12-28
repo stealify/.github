@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 48" width="1200" height="48" fill="none">
+  <defs>
+    <linearGradient id="upd-beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D9162B" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#D9162B"/>
+      <stop offset="50%" stop-color="#FF2A3C"/>
+      <stop offset="80%" stop-color="#D9162B"/>
+      <stop offset="100%" stop-color="#D9162B" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="upd-glow" x="-10%" y="-60%" width="120%" height="220%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Subtle Holonomic Wave -->
+  <path d="M40 24 Q180 6, 320 24 T600 24 T880 24 T1160 24" stroke="#FF2A3C" stroke-opacity="0.32" stroke-width="1.5" fill="none"/>
+
+  <!-- Main Glowing Plasma Beam -->
+  <line x1="24" y1="24" x2="546" y2="24" stroke="url(#upd-beam)" stroke-width="3" filter="url(#upd-glow)"/>
+  <line x1="654" y1="24" x2="1176" y2="24" stroke="url(#upd-beam)" stroke-width="3" filter="url(#upd-glow)"/>
+
+  <!-- Left HUD Hash-Marks -->
+  <g fill="#D9162B">
+    <polygon points="110,16 122,16 114,32 102,32"/>
+    <polygon points="128,16 140,16 132,32 120,32"/>
+    <polygon points="146,16 158,16 150,32 138,32"/>
+  </g>
+
+  <!-- Right HUD Hash-Marks -->
+  <g fill="#D9162B">
+    <polygon points="1090,16 1078,16 1086,32 1098,32"/>
+    <polygon points="1072,16 1060,16 1068,32 1080,32"/>
+    <polygon points="1054,16 1042,16 1050,32 1062,32"/>
+  </g>
+
+  <!-- Central Twin-Fang Notch -->
+  <polygon points="546,24 562,8 638,8 654,24 638,40 562,40" fill="#0A0A0D" stroke="#D9162B" stroke-width="2"/>
+  <polygon points="580,14 590,34 598,14" fill="#EFECE6"/>
+  <polygon points="620,14 610,34 602,14" fill="#EFECE6"/>
+  <circle cx="600" cy="24" r="3" fill="#FF2A3C" filter="url(#upd-glow)"/>
+</svg>

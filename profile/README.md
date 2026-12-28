@@ -1,6 +1,64 @@
+<div align="center">
+
+  <img src="../assets/stealify-wordmark-hud.svg" alt="STEALIFY // VAMPIRE EDITION • BARE METAL" width="840" />
+
+  <br /><br />
+
+  <img src="../assets/lumi-vampire-emblem.svg" alt="Vampire Lumi Emblem" width="160" />
+
+  <br /><br />
+
+  <p>
+    <img src="../assets/badge-bare-metal.svg" alt="RUNTIME: 0B BARE METAL" />
+    <img src="../assets/badge-arena-speed.svg" alt="ARENA QUERY: 9.34 µs" />
+    <img src="../assets/badge-partition.svg" alt="11,257 FILES: 267 ms" />
+  </p>
+
+</div>
+
+> **"52KB*"** — *plus 1 OS, 1 browser engine, and 400MB of GPU drivers doing all the actual work.*  
+> **Stealify — Vampire Edition** drains the bloated-runtime playbook and backs it with bare metal.
+
+Meet **Vampire Lumi** — the official mascot of Stealify. Built in the **Gothic Cyber Crimson** palette (`#0A0A0D`, `#D9162B`, `#FF2A3C`, `#EFECE6`, `#4A4D55`).
+
 <p align="center">
-  <img src="../assets/stealify-wordmark.svg" alt="Stealify" width="460" />
+  <img src="../assets/uv-plasma-divider.svg" alt="UV Plasma Divider" width="100%" />
 </p>
+
+## ⚡ Core Repositories
+
+| Repository | Role |
+| :--- | :--- |
+| [`stealify/lang`](https://github.com/stealify/lang) | Tagged-template C11 lowering, erasable TS, JSONL diagnostics/fixits, compile-time plugins, `diff-opt` UB oracle, `BlastTriplet` |
+| [`stealify/stealify`](https://github.com/stealify/stealify) | Compiler Stack distribution & runtime orchestration |
+| [`stealify/b8g`](https://github.com/stealify/b8g) | Big Engine — universal component & sandbox feedback interface |
+| [`stealify/browser-sdk`](https://github.com/stealify/browser-sdk) | Lightweight C11 `ecma-script-vm-eval` and browser runtime primitives |
+| [`stealify/node`](https://github.com/stealify/node) | Node.js Stealify integration |
+| [`stealify/modules`](https://github.com/stealify/modules) | `@stealify/modules` curated core modules |
+| [`stealify/stealify-get`](https://github.com/stealify/stealify-get) | Content-addressed artifact fetcher & deployment tool |
+| [`awesome-os`](https://github.com/awesome-os) | Paired OS capability ecosystem (`cap-skia`, `cap-dawn`, `cap-chromium-content`, `react-native-osmium`) |
+
+<p align="center">
+  <img src="../assets/uv-plasma-divider.svg" alt="UV Plasma Divider" width="100%" />
+</p>
+
+## 🎨 Brand Asset Directory (`assets/`)
+
+All vector assets are standalone, zero-dependency SVGs in the **Gothic Cyber Crimson** palette:
+
+```text
+assets/
+├── lumi-vampire-emblem.svg     # 512x512 Vampire Lumi hex HUD emblem
+├── stealify-wordmark-hud.svg   # 960x200 GitHub header wordmark
+├── fanged-chip-icon.svg        # 512x512 Bare-metal fanged silicon chip
+├── uv-plasma-divider.svg       # 1200x48 Holonomic UV plasma divider
+├── badge-bare-metal.svg        # 220x32  RUNTIME | 0B BARE METAL
+├── badge-arena-speed.svg       # 220x32  ARENA QUERY | 9.34 µs
+├── badge-partition.svg         # 240x32  11,257 FILES | 267 ms
+└── stealify-favicon.svg        # 64x64   Twin-fang + crimson eye favicon
+```
+
+---
 
 # Announcement: The Stealify Lang Universal Model
 
